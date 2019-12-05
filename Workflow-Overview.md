@@ -33,3 +33,7 @@ The Infinite Campus portion of the process starts is contained within the PowerS
 5. Create entries in `XCanvasDelete` for records that were deleted in Canvas that we want reflected
 6. Delete entries from IC Tables using the data from `XCanvasDelete`
 7. `COMMIT` the `TRANSACTION` if there were no errors.
+
+
+Below shows a diagram of the default IC tables that are used in relation to Section. (Gives a general idea about how IC structures categories, assignments, and scores)
+![IC Gradebook Structure Diagram](http://db.tannercrook.com/wp-content/uploads/2019/12/ICGradebookStructure.png)
