@@ -1,5 +1,3 @@
-# Workflow Overview
-
 This overview hopefully will dive deeper into the technical explanation of the process that should take place with the scripts. 
 
 ## Canvas
